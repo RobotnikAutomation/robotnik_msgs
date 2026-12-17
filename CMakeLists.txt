@@ -62,6 +62,7 @@ add_message_files(DIRECTORY msg
     BatteryDockingStatusStamped.msg
     BoolArray.msg
     MotorPID.msg
+    MotorPIDStamped.msg
     MotorCurrent.msg
     Pose2DArray.msg
     Pose2DStamped.msg
